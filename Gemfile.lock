@@ -185,7 +185,7 @@ GEM
     ed25519 (1.4.0)
     email_validator (2.2.4)
       activemodel
-    erb (5.0.1)
+    erb (6.0.1.1)
     erb_lint (0.9.0)
       activesupport
       better_html (>= 2.0.1)
